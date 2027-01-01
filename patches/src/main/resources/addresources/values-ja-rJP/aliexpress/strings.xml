@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="hx_aliexpress_section_navigation">ナビゲーション</string>
-  <string name="h<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <string name="hx_aliexpress_section_navigation">ナビゲーション</string>
   <string name="hx_aliexpress_section_browsing">ブラウジング</string>
   <string name="hx_aliexpress_section_rewards">リワード</string>
   <string name="hx_aliexpress_section_checkout">チェックアウト</string>
