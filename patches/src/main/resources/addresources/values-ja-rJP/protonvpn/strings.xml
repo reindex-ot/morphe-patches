@@ -25,7 +25,7 @@
   <string name="hx_protonvpn_disconnected_channel">VPNが勝手に終了したら通知します</string>
   <string name="hx_protonvpn_wifi_title">Wi-Fiで接続</string>
   <string name="hx_protonvpn_wifi_hint">スマートフォンがWi-Fiネットワークに参加したら接続します。アプリを閉じている間も動作します</string>
-  <string name="hx_protonvpn_wifi_off">オフ</string>
+  <string name="hx_protonvpn_wifi_off">OFF</string>
   <string name="hx_protonvpn_wifi_any">すべてのWi-Fiで</string>
   <string name="hx_protonvpn_wifi_without_password">パスワードのないWi-Fiでのみ</string>
   <string name="hx_protonvpn_wifi_disconnect_title">Wi-Fiから離れたら切断</string>

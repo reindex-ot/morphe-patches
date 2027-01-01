@@ -79,7 +79,7 @@
   <string name="hx_patch_description_hide_viber_out_and_channel_promotions">通話タブとキーパッドのViber Outバナーと案内、チャットリストのチャンネルとボットのおすすめを非表示にします。</string>
   <string name="hx_patch_description_floating_navigation_bar">下部タブをページの上に浮かぶバーで表示します。Liquid GlassまたはMaterial 3が選べます。ガラスのぼかしにはAndroid 12以降、ガラスレンズにはAndroid 13以降が必要です。</string>
   <string name="hx_patch_description_hide_ads">チャットリスト、その他画面、探索、検索、通話後の広告を非表示にします。</string>
-  <string name="hx_patch_description_hide_foldered_groups">フォルダ内のグループとコミュニティを「すべて」タブから非表示にします。パッチメニューでオンにしてください。</string>
+  <string name="hx_patch_description_hide_foldered_groups">フォルダ内のグループとコミュニティを「すべて」タブから非表示にします。パッチメニューでONにしてください。</string>
   <string name="hx_patch_description_hide_image_remix">画像のリミックス操作とリミックスの案内ポップアップを非表示にします。</string>
   <string name="hx_patch_description_hide_navigation_buttons">選択したタブを下部バーから非表示にします。</string>
   <string name="hx_patch_description_change_header">上部バーの楽天Viberロゴを「Viber」の文字に置き換えます。パッチメニューでは、文字付き・文字なしのViberアイコンや元のロゴも選べます。</string>
@@ -102,7 +102,7 @@
   <string name="hx_patch_description_show_who_called_in_groups">グループチャットで、不在着信と応答した通話の下に発信者名を表示します。</string>
   <string name="hx_patch_description_mute_business_chats">ビジネスチャットのチャットリストメニューにViber自体の「ミュート」項目を追加し、「チャットをミュート」のスイッチがあるチャット情報ページ全体を表示します。ビジネスをブロックすると、そこの「メッセージを受信」スイッチが置き換わります。</string>
   <string name="hx_patch_description_snooze_chats_forever">スヌーズしたグループ、コミュニティ、チャンネルを、スヌーズを解除するまでチャットリストの下部でミュートしたままにします。</string>
-  <string name="hx_patch_description_mute_reaction_sound">メッセージにリアクションしたときの音をオフにします。他の音はそのまま鳴ります。</string>
+  <string name="hx_patch_description_mute_reaction_sound">メッセージにリアクションしたときの音をOFFにします。他の音はそのまま鳴ります。</string>
   <string name="hx_patch_description_spoof_signature">アプリがメッセージを送受信し、プッシュトークンを取得できるようにします。</string>
   <string name="hx_patch_description_start_folder">チャットを選択したフォルダで開きます。</string>
   <string name="hx_patch_description_unfiled_chats">カスタムフォルダに入っていないチャット用のフォルダタブを追加します。</string>
@@ -135,7 +135,7 @@
   <string name="hx_viber_auto_backup_storage_root">ストレージのルート</string>
   <string name="hx_viber_auto_backup_never">なし</string>
   <string name="hx_viber_auto_backup_unlimited">無制限</string>
-  <string name="hx_viber_auto_backup_off">オフ</string>
+  <string name="hx_viber_auto_backup_off">OFF</string>
   <string name="hx_viber_auto_backup_every_hour">1時間</string>
   <string name="hx_viber_auto_backup_every_six_hours">6時間</string>
   <string name="hx_viber_auto_backup_every_twelve_hours">12時間</string>

@@ -126,8 +126,8 @@
   <string name="hx_outlook_ai_test_reply_in">%1$s（%2$s）</string>
   <string name="hx_outlook_ai_test_show_details">リクエストと応答</string>
   <string name="hx_outlook_ai_test_truncated">省略しています。%2$d 文字中、先頭の %1$d 文字を表示中</string>
-  <string name="hx_outlook_ai_page_not_set_up">オン。開始するにはプロバイダーとモデルを選んでください</string>
-  <string name="hx_outlook_ai_page_on">オン。%2$s の %1$s を使用中</string>
+  <string name="hx_outlook_ai_page_not_set_up">ON。開始するにはプロバイダーとモデルを選んでください</string>
+  <string name="hx_outlook_ai_page_on">ON。%2$s の %1$s を使用中</string>
   <string name="hx_outlook_ai_switch_summary">各メールの […] メニューに「AI で要約」を追加します</string>
   <string name="hx_outlook_ai_api_key_remove">削除</string>
   <string name="hx_outlook_ai_none">なし</string>

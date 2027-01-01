@@ -4,7 +4,7 @@
   <string name="hx_moviebox_videos_at_once_description">MovieBox で同時にダウンロードする動画の数</string>
   <string name="hx_moviebox_videos_at_once_default">%1$d（デフォルト）</string>
   <string name="hx_moviebox_faster_downloads">ダウンロードを高速化</string>
-  <string name="hx_moviebox_faster_downloads_description">オフのときは MovieBox 標準のダウンローダーを使います</string>
+  <string name="hx_moviebox_faster_downloads_description">OFFのときは MovieBox 標準のダウンローダーを使います</string>
   <string name="hx_moviebox_download_connections">ダウンロード接続数</string>
   <string name="hx_moviebox_download_connections_description">ウェブサイトからダウンロードする各パートごと</string>
   <string name="hx_moviebox_download_connections_limit">最大 %1$d</string>

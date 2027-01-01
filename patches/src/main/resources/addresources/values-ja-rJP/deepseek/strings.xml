@@ -29,7 +29,7 @@
   <string name="hx_patch_name_remove_attachment_prompt_suggestions">添付後のプロンプト提案を削除</string>
   <string name="hx_patch_description_remove_attachment_prompt_suggestions">ファイル添付後に表示される提案を非表示にします</string>
   <string name="hx_deepseek_section_storage">ストレージ</string>
-  <string name="hx_deepseek_cache_off">オフ</string>
+  <string name="hx_deepseek_cache_off">OFF</string>
   <string name="hx_deepseek_cache_days">%1$d日</string>
   <string name="hx_patch_name_clear_old_cached_images">古いキャッシュ画像を削除</string>
   <string name="hx_patch_description_clear_old_cached_images">経過日数に応じてキャッシュ画像を削除します</string>
@@ -45,7 +45,7 @@
   <string name="hx_patch_name_custom_accent_color">アクセントカラーをカスタマイズ</string>
   <string name="hx_patch_description_custom_accent_color">ボタンとチップの色を変更します</string>
   <string name="hx_patch_name_keep_chats_out_of_model_training">チャットをモデル学習に使わない</string>
-  <string name="hx_patch_description_keep_chats_out_of_model_training">「モデルを改善」をオフにします</string>
+  <string name="hx_patch_description_keep_chats_out_of_model_training">「モデルを改善」をOFFにします</string>
   <string name="hx_patch_name_continue_paused_replies_automatically">停止した回答を自動で続ける</string>
   <string name="hx_patch_description_continue_paused_replies_automatically">長い回答が途中で止まったら「続ける」を自動でタップします</string>
   <string name="hx_deepseek_login_entry_label">パッチ</string>
@@ -53,7 +53,7 @@
   <string name="hx_patch_description_open_patches_from_sign_in">ログイン画面にパッチボタンを追加します</string>
   <string name="hx_deepseek_section_voice_input">音声入力</string>
   <string name="hx_deepseek_voice_default">アプリのデフォルト</string>
-  <string name="hx_deepseek_voice_off">オフ</string>
+  <string name="hx_deepseek_voice_off">OFF</string>
   <string name="hx_deepseek_voice_milliseconds">%1$d ms</string>
   <string name="hx_deepseek_voice_seconds">%1$d s</string>
   <string name="hx_deepseek_voice_kilobits">%1$d kbps</string>
@@ -173,7 +173,7 @@
   <string name="hx_deepseek_wallpaper_fit_bottom">下半分</string>
   <string name="hx_patch_name_chat_wallpaper">チャットの壁紙</string>
   <string name="hx_patch_description_chat_wallpaper">チャットの背景に画像を表示します</string>
-  <string name="hx_deepseek_avatar_mode_off">オフ</string>
+  <string name="hx_deepseek_avatar_mode_off">OFF</string>
   <string name="hx_deepseek_avatar_mode_whale">DeepSeekのクジラ</string>
   <string name="hx_deepseek_avatar_mode_custom">カスタム画像</string>
   <string name="hx_deepseek_avatar_choose_title">アバター画像を選択</string>
@@ -193,9 +193,9 @@
   <string name="hx_deepseek_behavior_keep_text">テキストのまま</string>
   <string name="hx_deepseek_behavior_show">表示</string>
   <string name="hx_deepseek_behavior_remove">削除</string>
-  <string name="hx_deepseek_behavior_search_on">オン</string>
+  <string name="hx_deepseek_behavior_search_on">ON</string>
   <string name="hx_deepseek_behavior_search_keep">前回の状態を保持</string>
-  <string name="hx_deepseek_behavior_search_off">オフ</string>
+  <string name="hx_deepseek_behavior_search_off">OFF</string>
   <string name="hx_deepseek_behavior_select_title">テキスト選択時の形式</string>
   <string name="hx_deepseek_behavior_select_description">選択した回答テキストの形式</string>
   <string name="hx_deepseek_behavior_style_title">テキスト選択の方式</string>
@@ -279,14 +279,14 @@
   <string name="hx_deepseek_local_api_server">サーバー</string>
   <string name="hx_deepseek_local_api_connection">接続</string>
   <string name="hx_deepseek_local_api_status">状態</string>
-  <string name="hx_deepseek_local_api_status_off">オフ</string>
+  <string name="hx_deepseek_local_api_status_off">OFF</string>
   <string name="hx_deepseek_local_api_status_starting">起動中</string>
   <string name="hx_deepseek_local_api_status_running">ポート%1$dで実行中</string>
   <string name="hx_deepseek_local_api_status_port_taken">別のアプリがポート%1$dを使っていて、キーが渡った可能性があります。別のポートを選んで、キーを置き換えてください</string>
   <string name="hx_deepseek_local_api_status_may_stop">Androidがバックグラウンドで停止しました。再開するにはDeepSeekを開いてください</string>
   <string name="hx_deepseek_local_api_status_failed">起動できませんでした</string>
   <string name="hx_deepseek_local_api_status_signed_out">リクエストに応答するにはDeepSeekにログインしてください</string>
-  <string name="hx_deepseek_local_api_status_verification">一時停止中: DeepSeekがCAPTCHAを求めています。チャットでメッセージを送ってCAPTCHAを解き、ローカルAPIをオフにしてからオンに戻してください</string>
+  <string name="hx_deepseek_local_api_status_verification">一時停止中: DeepSeekがCAPTCHAを求めています。チャットでメッセージを送ってCAPTCHAを解き、ローカルAPIをOFFにしてからONに戻してください</string>
   <string name="hx_deepseek_local_api_status_no_network">ネットワークがありません</string>
   <string name="hx_deepseek_local_api_status_rate_limited">DeepSeekがこのアカウントを制限しています。しばらくしてからお試しください</string>
   <string name="hx_deepseek_local_api_status_busy">DeepSeekのサーバーが混み合っています</string>
@@ -301,7 +301,7 @@
   <string name="hx_deepseek_local_api_port_invalid">%1$dから%2$dのポートを使ってください</string>
   <string name="hx_deepseek_local_api_setup">他のアプリでOpenAI互換プロバイダーを選び、このアドレスとキーを入力してください。モデルはdeepseek-defaultです</string>
   <string name="hx_deepseek_local_api_note">リクエストはアカウントの上限に数えられます。1日に数十件のリクエストでCAPTCHAが表示されることがあり、自動利用によりDeepSeekがアカウントを制限する場合があります</string>
-  <string name="hx_deepseek_local_api_notification_title">ローカルAPIはオンです</string>
+  <string name="hx_deepseek_local_api_notification_title">ローカルAPIはONです</string>
   <string name="hx_deepseek_local_api_notification_text">この端末のアプリが%1$sで利用できます</string>
   <string name="hx_deepseek_local_api_notification_starting">ローカルAPIを起動中</string>
   <string name="hx_deepseek_local_api_notification_stop">停止</string>
