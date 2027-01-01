@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="hx_patch_risk_remove_late_flag">遅れて投稿しても、制限時間内の時刻で送信されます。ただし BeReal で遅延として表示される場合があります</string>
-  <string name="hx_patch_risk_post_from_gallery">BeReal はカメラ撮影用ですが、選択した写真を送信します。一部が削除される場合があります</string>
-  <string name="hx_patch_risk_custom_location">実際の場所ではなく、選択した場所が投稿に付きます。すべての場所が BeReal に受け付けられるとは限りません</string>
+  <string name="hx_patch_risk_remove_late_flag">遅れて投稿しても、制限時間内の時刻で送信されます。ただし BeReal で遅延と表示される場合があります</string>
+  <string name="hx_patch_risk_post_from_gallery">BeReal はカメラで撮影するためのアプリですが、選択した写真を送信します。一部が削除される場合があります</string>
+  <string name="hx_patch_risk_custom_location">投稿には実際の場所ではなく、選択した場所が付きます。すべての場所が BeReal に受け付けられるとは限りません</string>
 </resources>

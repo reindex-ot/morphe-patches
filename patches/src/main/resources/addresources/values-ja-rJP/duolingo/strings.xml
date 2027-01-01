@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="hx_patch_risk_skip_collected_puzzle_pieces">デバイスが不足しているピースを選び、Duolingo に保存されます。すべてのピースが受け付けられるとは限りません</string>
+  <string name="hx_patch_risk_skip_collected_puzzle_pieces">不足しているピースをデバイスが選び、Duolingo に保存されます。Duolingo がすべてのピースを受け付けるとは限りません</string>
 </resources>

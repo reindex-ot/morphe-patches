@@ -2,11 +2,11 @@
 <resources>
   <string name="hx_protonvpn_pause_button">一時停止</string>
   <string name="hx_protonvpn_pause_title">VPN を一時停止</string>
-  <string name="hx_protonvpn_pause_hint">時間を選ぶと今すぐ切断します。時間が終わると VPN に再接続します</string>
-  <string name="hx_protonvpn_pause_default_title">既定の一時停止時間</string>
-  <string name="hx_protonvpn_pause_default_hint">「一時停止」をタップするとこの時間だけ切断します。長押しすると別の時間を選べます</string>
+  <string name="hx_protonvpn_pause_hint">選んだ時間だけ切断し、終了後に VPN に再接続します</string>
+  <string name="hx_protonvpn_pause_default_title">デフォルトの一時停止時間</string>
+  <string name="hx_protonvpn_pause_default_hint">「一時停止」をタップすると設定した時間だけ切断します。長押しすると別の時間を選べます</string>
   <string name="hx_protonvpn_pause_default">デフォルト</string>
-  <string name="hx_protonvpn_pause_make_default">既定にする</string>
+  <string name="hx_protonvpn_pause_make_default">デフォルトにする</string>
   <string name="hx_protonvpn_pause_set">設定</string>
   <string name="hx_protonvpn_pause_custom">カスタム</string>
   <string name="hx_protonvpn_pause_custom_hint">分</string>
@@ -14,7 +14,7 @@
   <string name="hx_protonvpn_pause_minutes">%1$d 分</string>
   <string name="hx_protonvpn_pause_hour">%1$d 時間</string>
   <string name="hx_protonvpn_pause_hours">%1$d 時間</string>
-  <string name="hx_protonvpn_pause_paused_for">VPN を %1$s 一時停止しています</string>
+  <string name="hx_protonvpn_pause_paused_for">VPN を %1$s 一時停止中</string>
   <string name="hx_protonvpn_pause_resume_countdown">再開（残り %1$s）</string>
   <string name="hx_protonvpn_pause_notification_title">VPN を一時停止中</string>
   <string name="hx_protonvpn_pause_notification_text">タイマーが終わると再接続します。</string>
@@ -22,14 +22,14 @@
   <string name="hx_protonvpn_disconnected_title">VPN が切断されました</string>
   <string name="hx_protonvpn_disconnected_text">通信は Proton VPN を経由していません</string>
   <string name="hx_protonvpn_disconnected_reconnect">再接続</string>
-  <string name="hx_protonvpn_disconnected_channel">VPN が勝手に終了したら通知します</string>
+  <string name="hx_protonvpn_disconnected_channel">VPN が意図せず終了した場合に通知します</string>
   <string name="hx_protonvpn_wifi_title">Wi-Fi で接続</string>
-  <string name="hx_protonvpn_wifi_hint">スマートフォンが Wi-Fi ネットワークに参加したら接続します。アプリを閉じている間も動作します</string>
+  <string name="hx_protonvpn_wifi_hint">スマートフォンが Wi-Fi ネットワークに接続すると VPN に接続します。アプリを閉じている間も動作します</string>
   <string name="hx_protonvpn_wifi_off">OFF</string>
-  <string name="hx_protonvpn_wifi_any">すべての Wi-Fi で</string>
-  <string name="hx_protonvpn_wifi_without_password">パスワードのない Wi-Fi でのみ</string>
+  <string name="hx_protonvpn_wifi_any">すべての Wi-Fi</string>
+  <string name="hx_protonvpn_wifi_without_password">パスワードなしの Wi-Fi のみ</string>
   <string name="hx_protonvpn_wifi_disconnect_title">Wi-Fi から離れたら切断</string>
-  <string name="hx_protonvpn_wifi_disconnect_summary">「Wi-Fi で接続」が開始した場合のみ VPN を終了します</string>
+  <string name="hx_protonvpn_wifi_disconnect_summary">「Wi-Fi で接続」で開始した VPN のみ終了します</string>
   <string name="hx_protonvpn_title_latency">レイテンシ</string>
   <string name="hx_protonvpn_title_load">負荷</string>
   <string name="hx_protonvpn_sort">並び替え</string>
@@ -38,7 +38,7 @@
   <string name="hx_protonvpn_tag_streaming">ストリーミング</string>
   <string name="hx_protonvpn_tag_ipv4">IPv4</string>
   <string name="hx_protonvpn_tag_ipv6">IPv6</string>
-  <string name="hx_protonvpn_latency">%1$d ミリ秒</string>
+  <string name="hx_protonvpn_latency">%1$d ms</string>
   <string name="hx_protonvpn_latency_measuring">… ms</string>
   <string name="hx_protonvpn_latency_unknown">–</string>
 </resources>
