@@ -245,7 +245,7 @@
   <string name="hx_deepseek_reply_ready">回答ができました</string>
   <string name="hx_deepseek_reply_ready_channel">完了した回答</string>
   <string name="hx_patch_name_gmscore_support">GmsCore 対応</string>
-  <string name="hx_patch_description_gmscore_support">Google Play 開発者サービスのない端末で DeepSeek を開き、MicroG 経由で Google ログインできます。MicroG 8 が必要です。オプションで選択した場合は MicroG 7 でも使えます。</string>
+  <string name="hx_patch_description_gmscore_support">Google Play 開発者サービスのないデバイスで DeepSeek を開き、MicroG 経由で Google ログインできます。MicroG 8 が必要です。オプションで選択した場合は MicroG 7 でも使えます。</string>
   <string name="hx_deepseek_section_accounts">アカウント</string>
   <string name="hx_patch_name_switch_between_saved_accounts">保存したアカウントを切り替え</string>
   <string name="hx_patch_description_switch_between_saved_accounts">ログアウトせずにアカウントを切り替えます</string>
@@ -274,7 +274,7 @@
   <string name="hx_deepseek_accounts_remove_failed">アカウントを削除できませんでした。もう一度お試しください</string>
   <string name="hx_deepseek_accounts_sign_in_label">保存したアカウント</string>
   <string name="hx_patch_name_local_api">ローカル API</string>
-  <string name="hx_patch_description_local_api">この端末の他のアプリから DeepSeek アカウントを使えるようにします</string>
+  <string name="hx_patch_description_local_api">このデバイスの他のアプリから DeepSeek アカウントを使えるようにします</string>
   <string name="hx_deepseek_local_api_title">ローカル API</string>
   <string name="hx_deepseek_local_api_server">サーバー</string>
   <string name="hx_deepseek_local_api_connection">接続</string>
@@ -302,7 +302,7 @@
   <string name="hx_deepseek_local_api_setup">他のアプリで OpenAI 互換プロバイダーを選び、このアドレスとキーを入力してください。モデルは deepseek-default です</string>
   <string name="hx_deepseek_local_api_note">リクエストはアカウントの上限に数えられます。1 日に数十件のリクエストで CAPTCHA が表示されることがあり、自動利用により DeepSeek がアカウントを制限する場合があります</string>
   <string name="hx_deepseek_local_api_notification_title">ローカル API は ON です</string>
-  <string name="hx_deepseek_local_api_notification_text">この端末のアプリが %1$s で利用できます</string>
+  <string name="hx_deepseek_local_api_notification_text">このデバイスのアプリが %1$s で利用できます</string>
   <string name="hx_deepseek_local_api_notification_starting">ローカル API を起動中</string>
   <string name="hx_deepseek_local_api_notification_stop">停止</string>
   <string name="hx_deepseek_section_summary_replies">コピー、エクスポート、上限、絵文字の雨</string>
@@ -320,5 +320,5 @@
   <string name="hx_patch_risk_lift_edit_and_regenerate_limits">回答が 6 件を超えると、「再生成」は選んだオプションなしで質問を新しいバージョンとして送り直します。DeepSeek 側で止められる場合もあります</string>
   <string name="hx_patch_risk_continue_paused_replies_automatically">回答 1 件につき最大 5 回、「続ける」を自動でタップします。通常より多くのリクエストが送信されます</string>
   <string name="hx_patch_risk_local_api">他のアプリがあなたのアカウントでチャットできるようになります。キーは信頼できるアプリにだけ渡してください</string>
-  <string name="hx_patch_risk_disable_root_checks">DeepSeek は端末の root 化をチェックします。root 化された端末として認識される場合もあります</string>
+  <string name="hx_patch_risk_disable_root_checks">DeepSeek はデバイスの root 化をチェックします。root 化されたデバイスとして認識される場合もあります</string>
 </resources>
