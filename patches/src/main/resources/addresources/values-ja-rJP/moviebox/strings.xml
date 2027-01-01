@@ -2,21 +2,21 @@
 <resources>
   <string name="hx_moviebox_videos_at_once">同時ダウンロード数</string>
   <string name="hx_moviebox_videos_at_once_description">同時にダウンロードする動画の数</string>
-  <string name="hx_moviebox_videos_at_once_default">%1$d（デフォルト）</string>
+  <string name="hx_moviebox_videos_at_once_default">%1$d (デフォルト)</string>
   <string name="hx_moviebox_faster_downloads">高速ダウンロード</string>
-  <string name="hx_moviebox_faster_downloads_description">OFF のときは MovieBox 標準のダウンローダーを使います</string>
+  <string name="hx_moviebox_faster_downloads_description">OFF のときは MovieBox 標準のダウンローダーを使用します</string>
   <string name="hx_moviebox_download_connections">ダウンロード接続数</string>
   <string name="hx_moviebox_download_connections_description">ウェブサイトからダウンロードする際のパートごとの接続数</string>
   <string name="hx_moviebox_download_connections_limit">最大 %1$d</string>
-  <string name="hx_moviebox_download_connections_default">最大 %1$d（デフォルト）</string>
+  <string name="hx_moviebox_download_connections_default">最大 %1$d (デフォルト)</string>
   <string name="hx_moviebox_download_connections_custom">カスタム</string>
   <string name="hx_moviebox_download_connections_per_part">パートごとの接続数</string>
-  <string name="hx_moviebox_download_connections_warning">不明な場合は変更しないでください。接続数が多すぎると、ダウンロードが遅くなったり失敗したりすることがあります</string>
+  <string name="hx_moviebox_download_connections_warning">不明な場合は変更しないでください。接続数が多すぎる場合、ダウンロードが遅くなったり失敗することがあります。</string>
   <string name="hx_moviebox_download_connections_range">%1$d から %2$d までの整数を入力してください</string>
   <string name="hx_moviebox_hide_home_categories">ホームのカテゴリーを非表示</string>
   <string name="hx_moviebox_hide_home_categories_description">ホームの上部にあるカテゴリーが対象</string>
   <string name="hx_moviebox_hide_home_rows">ホームの行を非表示</string>
-  <string name="hx_moviebox_hide_home_rows_description">各カテゴリー内の行が対象</string>
+  <string name="hx_moviebox_hide_home_rows_description">各カテゴリー内の行が対象です。</string>
   <string name="hx_moviebox_none_hidden">なし</string>
   <string name="hx_moviebox_hidden_count">%1$d 件が非表示</string>
   <string name="hx_moviebox_one_category_stays">ホームには常にカテゴリーが 1 つ残ります</string>
@@ -40,7 +40,7 @@
   <string name="hx_moviebox_search_languages_description">プレーヤーの字幕検索に表示されるタブ</string>
   <string name="hx_moviebox_search_languages_all">すべて</string>
   <string name="hx_moviebox_region">リージョン</string>
-  <string name="hx_moviebox_region_description">タイトルと吹き替え音声の国</string>
+  <string name="hx_moviebox_region_description">タイトルと吹き替え音声のリージョン</string>
   <string name="hx_moviebox_region_automatic">自動</string>
-  <string name="hx_moviebox_region_search">国を検索</string>
+  <string name="hx_moviebox_region_search">リージョンを検索</string>
 </resources>
