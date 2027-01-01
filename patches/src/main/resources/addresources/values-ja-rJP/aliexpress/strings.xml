@@ -42,15 +42,15 @@
   <string name="hx_patch_name_spoof_signature">署名を偽装</string>
   <string name="hx_patch_name_use_daily_spin">デイリースピンを使う</string>
   <string name="hx_patch_description_choose_checkout_currency">チェックアウトと支払いのリクエストを選んだ通貨で送り、アプリのほかの部分は自分の通貨のままにします。パッチメニューで通貨を選ぶと有効になります。</string>
-  <string name="hx_patch_description_claim_gogo_match_check_in">アプリを開いたときに、ゴーゴーマッチのデイリーチェックイン報酬を受け取ります。パッチメニューでONにすると有効になります。</string>
+  <string name="hx_patch_description_claim_gogo_match_check_in">アプリを開いたときに、ゴーゴーマッチのデイリーチェックイン報酬を受け取ります。パッチメニューで ON にすると有効になります。</string>
   <string name="hx_patch_description_clone_app">アプリのパッケージ名を変更して、AliExpress を複数インストールできるようにします。デフォルトではパッケージ名に「.clone1」が付きます。クローンごとに異なるパッケージ名が必要です。</string>
-  <string name="hx_patch_description_collect_daily_coins">アプリを開いたときに、デイリーコインのチェックインと閲覧タスクを行います。閲覧タスクはアプリを離れると一時停止し、戻ると再開します。パッチメニューでONにすると有効になります。</string>
+  <string name="hx_patch_description_collect_daily_coins">アプリを開いたときに、デイリーコインのチェックインと閲覧タスクを行います。閲覧タスクはアプリを離れると一時停止し、戻ると再開します。パッチメニューで ON にすると有効になります。</string>
   <string name="hx_patch_description_disable_analytics">利用統計とアフィリエイトリンクのレポートを止めます。</string>
   <string name="hx_patch_description_disable_update_prompts">自動更新のダイアログを削除します。「設定」のバージョンの行からは、手動で確認できます。</string>
   <string name="hx_patch_description_enable_image_saving">全画面表示した商品写真とレビュー写真に、保存ボタンを表示します。</string>
   <string name="hx_patch_description_fix_back_navigation">ホームではなく、元の検索結果、商品、ストアに戻ります。開いたままのページも増えます。</string>
   <string name="hx_patch_description_fix_dark_mode">標準のダークモードで白いままになる画面とウェブページを修正します。Android 10 以降が必要です。</string>
-  <string name="hx_patch_description_floating_navigation_bar">下部のタブを、ページの上に浮かぶバーに Liquid glass または Material 3 で表示します。ガラスのぼかしには Android 12 以降、ガラスレンズには Android 13 以降が必要です。パッチメニューでONにすると有効になります。</string>
+  <string name="hx_patch_description_floating_navigation_bar">下部のタブを、ページの上に浮かぶバーに Liquid glass または Material 3 で表示します。ガラスのぼかしには Android 12 以降、ガラスレンズには Android 13 以降が必要です。パッチメニューで ON にすると有効になります。</string>
   <string name="hx_patch_description_gmscore_support">Google Play 開発者サービスの代わりに、MicroG 経由でサインインします。MicroG 8、またはオプションで選んだ場合は MicroG 7 が必要です。</string>
   <string name="hx_patch_description_hide_navigation_buttons">選んだタブを下部のバーから隠します。</string>
   <string name="hx_patch_description_remove_bundle_deals">検索結果と商品フィードからまとめ買いセールの掲載を削除し、ホームのまとめ買いセールのボックスとタイルも削除します。SuperDeals のタイルも対象で、そちらには専用のスイッチがあります。</string>
@@ -60,7 +60,7 @@
   <string name="hx_patch_description_sanitize_sharing_links">トラッキング付きの短縮リンクではなく、通常の商品リンクを共有・コピーします。</string>
   <string name="hx_patch_description_skip_splash_promotions">起動時に表示される全画面のプロモーションをスキップします。</string>
   <string name="hx_patch_description_spoof_signature">パッチしたインストールで商品を読み込めるようにします。</string>
-  <string name="hx_patch_description_use_daily_spin">アプリを開いたときに、Play &amp; Earn の無料デイリースピンを使います。パッチメニューでONにすると有効になります。</string>
+  <string name="hx_patch_description_use_daily_spin">アプリを開いたときに、Play &amp; Earn の無料デイリースピンを使います。パッチメニューで ON にすると有効になります。</string>
   <string name="hx_patch_risk_collect_daily_coins">アプリを開いたときに、チェックインと商品のクリックを代わりに行います。すべてのコインが数えられるとは限りません</string>
   <string name="hx_patch_risk_use_daily_spin">アプリを開いたときに無料スピンを使います。毎回受け付けられるとは限りません</string>
   <string name="hx_patch_risk_claim_gogo_match_check_in">プレイしなくても、アプリを開いたときにチェックインを受け取ります。毎回数えられるとは限りません</string>

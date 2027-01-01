@@ -4,7 +4,7 @@
   <string name="hx_moviebox_videos_at_once_description">MovieBox で同時にダウンロードする動画の数</string>
   <string name="hx_moviebox_videos_at_once_default">%1$d（デフォルト）</string>
   <string name="hx_moviebox_faster_downloads">ダウンロードを高速化</string>
-  <string name="hx_moviebox_faster_downloads_description">OFFのときは MovieBox 標準のダウンローダーを使います</string>
+  <string name="hx_moviebox_faster_downloads_description">OFF のときは MovieBox 標準のダウンローダーを使います</string>
   <string name="hx_moviebox_download_connections">ダウンロード接続数</string>
   <string name="hx_moviebox_download_connections_description">ウェブサイトからダウンロードする各パートごと</string>
   <string name="hx_moviebox_download_connections_limit">最大 %1$d</string>
@@ -18,10 +18,10 @@
   <string name="hx_moviebox_hide_home_rows">ホームの行を非表示</string>
   <string name="hx_moviebox_hide_home_rows_description">各カテゴリーの中</string>
   <string name="hx_moviebox_none_hidden">なし</string>
-  <string name="hx_moviebox_hidden_count">%1$d件を非表示</string>
-  <string name="hx_moviebox_one_category_stays">ホームには常にカテゴリーが1つ残ります</string>
-  <string name="hx_moviebox_home_not_loaded">表示内容を一覧にするには、ホームを1回開いてください</string>
-  <string name="hx_moviebox_category_not_loaded">このカテゴリーの行を一覧にするには、ホームで1回開いてください</string>
+  <string name="hx_moviebox_hidden_count">%1$d 件を非表示</string>
+  <string name="hx_moviebox_one_category_stays">ホームには常にカテゴリーが 1 つ残ります</string>
+  <string name="hx_moviebox_home_not_loaded">表示内容を一覧にするには、ホームを 1 回開いてください</string>
+  <string name="hx_moviebox_category_not_loaded">このカテゴリーの行を一覧にするには、ホームで 1 回開いてください</string>
   <string name="hx_moviebox_category_without_rows">このカテゴリーには非表示にできる行がありません</string>
   <string name="hx_moviebox_every_row_hidden">カテゴリー全体を消すには「ホームのカテゴリーを非表示」を使ってください</string>
   <string name="hx_moviebox_other_region_rows">ほかのリージョンから</string>

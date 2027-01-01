@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="hx_blockit_all_suitcases_title">すべてのバッグ</string>
-  <string name="hx_blockit_all_suitcases_desc">ブロック中は3つのバッグすべてのアプリを使えます。OFFのときは手元のバッグだけが対象です。</string>
+  <string name="hx_blockit_all_suitcases_desc">ブロック中は 3 つのバッグすべてのアプリを使えます。OFF のときは手元のバッグだけが対象です。</string>
   <string name="hx_blockit_next_suitcase">次のバッグ</string>
 </resources>
