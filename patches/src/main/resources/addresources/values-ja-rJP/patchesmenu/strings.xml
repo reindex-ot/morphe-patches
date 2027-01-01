@@ -183,7 +183,7 @@
   <string name="hx_navbar_corner_description">角の形を、四角から丸みのあるピル形まで設定します</string>
   <string name="hx_menu_search">設定を検索</string>
   <string name="hx_menu_clear_search">検索を消去</string>
-  <string name="hx_menu_no_results">\"%1$s\"に一致する設定はありません</string>
+  <string name="hx_menu_no_results">「%1$s」に一致する設定はありません</string>
   <string name="hx_menu_new">新着</string>
   <string name="hx_menu_replaced_by">%1$sに置き換えられました</string>
   <string name="hx_menu_changelog_summary">すべてのリリースの内容</string>

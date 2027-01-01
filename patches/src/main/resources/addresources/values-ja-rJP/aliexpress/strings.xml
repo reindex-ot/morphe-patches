@@ -43,7 +43,7 @@
   <string name="hx_patch_name_use_daily_spin">デイリースピンを使う</string>
   <string name="hx_patch_description_choose_checkout_currency">チェックアウトと支払いのリクエストを選んだ通貨で送り、アプリのほかの部分は自分の通貨のままにします。パッチメニューで通貨を選ぶと有効になります。</string>
   <string name="hx_patch_description_claim_gogo_match_check_in">アプリを開いたときに、ゴーゴーマッチのデイリーチェックイン報酬を受け取ります。パッチメニューでオンにすると有効になります。</string>
-  <string name="hx_patch_description_clone_app">アプリのパッケージ名を変更して、AliExpress を複数インストールできるようにします。デフォルトではパッケージ名に \".clone1\" が付きます。クローンごとに異なるパッケージ名が必要です。</string>
+  <string name="hx_patch_description_clone_app">アプリのパッケージ名を変更して、AliExpress を複数インストールできるようにします。デフォルトではパッケージ名に「.clone1」が付きます。クローンごとに異なるパッケージ名が必要です。</string>
   <string name="hx_patch_description_collect_daily_coins">アプリを開いたときに、デイリーコインのチェックインと閲覧タスクを行います。閲覧タスクはアプリを離れると一時停止し、戻ると再開します。パッチメニューでオンにすると有効になります。</string>
   <string name="hx_patch_description_disable_analytics">利用統計とアフィリエイトリンクのレポートを止めます。</string>
   <string name="hx_patch_description_disable_update_prompts">自動更新のダイアログを削除します。「設定」のバージョンの行からは、手動で確認できます。</string>
