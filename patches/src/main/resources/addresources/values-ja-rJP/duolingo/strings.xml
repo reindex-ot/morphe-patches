@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="hx_patch_risk_skip_collected_puzzle_pieces">The phone chooses a piece you\'re missing and Duolingo saves it. It may not accept every piece</string>
+  <string name="hx_patch_risk_skip_collected_puzzle_pieces">端末が不足しているピースを選び、Duolingoに保存されます。すべてのピースが受け付けられるとは限りません</string>
 </resources>

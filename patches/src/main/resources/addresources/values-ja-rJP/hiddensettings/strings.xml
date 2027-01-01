@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="hx_hiddensettings_menu_appearance">外観</string>
-  <string name="hx_hiddensettings_menu_summary_appearance">AMOLED theme and surface colors</string>
-  <string name="hx_hiddensettings_menu_amoled_description">Makes dark mode pure black</string>
-  <string name="hx_hiddensettings_menu_surfaces">Surfaces</string>
+  <string name="hx_hiddensettings_menu_summary_appearance">AMOLEDテーマとサーフェスの色</string>
+  <string name="hx_hiddensettings_menu_amoled_description">ダークモードを純黒にします</string>
+  <string name="hx_hiddensettings_menu_surfaces">サーフェス</string>
   <string name="hx_hiddensettings_menu_surfaces_description">カード、ドロワーとボトムシート</string>
   <string name="hx_hiddensettings_menu_surfaces_black">ブラック</string>
-  <string name="hx_hiddensettings_menu_surfaces_dimmed">Dimmed</string>
+  <string name="hx_hiddensettings_menu_surfaces_dimmed">暗め</string>
   <string name="hx_hiddensettings_menu_surfaces_original">オリジナル</string>
 </resources>
