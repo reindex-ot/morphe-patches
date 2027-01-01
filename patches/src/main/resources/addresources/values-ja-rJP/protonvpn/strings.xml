@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="hx_protonvpn_pause_button">一時停止</string>
+  <string name="hx_protonvpn_pause_title">VPN を一時停止</string>
+  <string name="hx_protonvpn_pause_hint">Tap a time to disconnect now. The VPN reconnects when it runs out</string>
+  <string name="hx_protonvpn_pause_default_title">Default pause</string>
+  <string name="hx_protonvpn_pause_default_hint">A tap on Pause disconnects for this time. Hold Pause to pick another</string>
+  <string name="hx_protonvpn_pause_default">デフォルト</string>
+  <string name="hx_protonvpn_pause_make_default">Make it the default</string>
+  <string name="hx_protonvpn_pause_set">設定</string>
+  <string name="hx_protonvpn_pause_custom">カスタム</string>
+  <string name="hx_protonvpn_pause_custom_hint">Minutes</string>
+  <string name="hx_protonvpn_pause_minute">%1$d 分</string>
+  <string name="hx_protonvpn_pause_minutes">%1$d 分</string>
+  <string name="hx_protonvpn_pause_hour">%1$d 時間</string>
+  <string name="hx_protonvpn_pause_hours">%1$d 時間</string>
+  <string name="hx_protonvpn_pause_paused_for">VPN paused for %1$s</string>
+  <string name="hx_protonvpn_pause_resume_countdown">Resume (%1$s left)</string>
+  <string name="hx_protonvpn_pause_notification_title">VPN paused</string>
+  <string name="hx_protonvpn_pause_notification_text">Reconnects when the timer runs out.</string>
+  <string name="hx_protonvpn_pause_resume">Resume</string>
+  <string name="hx_protonvpn_disconnected_title">VPN disconnected</string>
+  <string name="hx_protonvpn_disconnected_text">Your traffic no longer uses Proton VPN</string>
+  <string name="hx_protonvpn_disconnected_reconnect">再接続</string>
+  <string name="hx_protonvpn_disconnected_channel">Warns you if the VPN ends by itself</string>
+  <string name="hx_protonvpn_wifi_title">Connect on Wi-Fi</string>
+  <string name="hx_protonvpn_wifi_hint">Connects when your phone joins a Wi-Fi network, also while the app is closed</string>
+  <string name="hx_protonvpn_wifi_off">Off</string>
+  <string name="hx_protonvpn_wifi_any">On any Wi-Fi</string>
+  <string name="hx_protonvpn_wifi_without_password">Only on Wi-Fi without a password</string>
+  <string name="hx_protonvpn_wifi_disconnect_title">Disconnect when leaving Wi-Fi</string>
+  <string name="hx_protonvpn_wifi_disconnect_summary">Ends the VPN only if Connect on Wi-Fi started it</string>
+  <string name="hx_protonvpn_title_latency">Latency</string>
+  <string name="hx_protonvpn_title_load">Load</string>
+  <string name="hx_protonvpn_sort">Sort</string>
+  <string name="hx_protonvpn_sort_latency_unavailable">Latency needs a connection without VPN</string>
+  <string name="hx_protonvpn_tag_best_scored">Proton\'s pick</string>
+  <string name="hx_protonvpn_tag_streaming">Streaming</string>
+  <string name="hx_protonvpn_tag_ipv4">IPv4</string>
+  <string name="hx_protonvpn_tag_ipv6">IPv6</string>
+  <string name="hx_protonvpn_latency">%1$d ミリ秒</string>
+  <string name="hx_protonvpn_latency_measuring">… ms</string>
+  <string name="hx_protonvpn_latency_unknown">–</string>
+</resources>
