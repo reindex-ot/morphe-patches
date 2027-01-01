@@ -7,7 +7,7 @@
   <string name="hx_outlook_summarize_summarizing">要約中</string>
   <string name="hx_outlook_summarize_answering">回答を作成中</string>
   <string name="hx_outlook_summarize_retry">再試行</string>
-  <string name="hx_outlook_summarize_open_settings">hxreborn パッチを開く</string>
+  <string name="hx_outlook_summarize_open_settings">hxreborn patch を開く</string>
   <string name="hx_outlook_summarize_destination">%2$s の %1$s</string>
   <string name="hx_outlook_summarize_summary_ready">要約が完了しました</string>
   <string name="hx_outlook_summarize_answer_ready">回答が完了しました</string>
