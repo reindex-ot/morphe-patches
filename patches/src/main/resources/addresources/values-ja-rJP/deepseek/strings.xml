@@ -21,7 +21,7 @@
   <string name="hx_patch_description_custom_home_greeting">ホーム画面に任意のテキストを表示します</string>
   <string name="hx_deepseek_section_appearance">外観</string>
   <string name="hx_patch_name_amoled_dark_theme">AMOLED ダークテーマ</string>
-  <string name="hx_patch_description_amoled_dark_theme">ダークモードのチャットと設定画面を純黒にします</string>
+  <string name="hx_patch_description_amoled_dark_theme">ダークモードのチャットと設定画面をピュアブラックにします</string>
   <string name="hx_patch_name_show_copy_button_on_code_in_reasoning">推論内のコードにコピーボタンを表示</string>
   <string name="hx_patch_description_show_copy_button_on_code_in_reasoning">推論内のコードにコピーボタンを追加します</string>
   <string name="hx_patch_name_show_standard_home_greeting">標準のホームあいさつを表示</string>
